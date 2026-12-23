@@ -4,5 +4,5 @@ Build commit 8032cd8949718b374bc44c1491131cb52bd14880. Bundle, kit check, submit
 - kit = site sha256 338b0043fdad089621af590666fddbafe140eb08c6d6bbe66dba084792285bf2
 - Format (Deliverables, RULES.txt; no starter): root main.ts, LICENSE; /input/ID.in to /output/ID.out, LF rows
 - PASS: kit 5 examples; vs own oracle: 2<10, signs, decimals, mixed, ties, 0-padded, >2^53, empty, 10k rows, no final LF
-- Size: main.ts LICENSE report, README removed; raw 1009 B, size model 527 (without report 213.998)
+- Size: main.ts LICENSE report, README removed; raw ~1010 B, size model ~531 (without report 213.998)
 - main.ts: Write, then Edit x3, never shown before
