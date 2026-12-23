@@ -1,1 +1,0 @@
-# byte-golf-sort-tsv
